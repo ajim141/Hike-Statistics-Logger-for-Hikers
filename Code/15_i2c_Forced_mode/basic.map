@@ -1,0 +1,876 @@
+Archive member included to satisfy reference by file (symbol)
+
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-exit.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o (exit)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-impure.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-exit.o) (_global_impure_ptr)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-init.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o (__libc_init_array)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memset.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o (memset)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sprintf.o)
+                              main.o (sprintf)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sprintf.o) (_svfprintf_r)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__call_atexit.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-exit.o) (__call_exitprocs)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-atexit.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__call_atexit.o) (atexit)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o) (_dtoa_r)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-fini.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__call_atexit.o) (__libc_fini_array)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o) (_localeconv_r)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o) (_malloc_r)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memchr-stub.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o) (memchr)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memcpy.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o) (memcpy)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mlock.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o) (__malloc_lock)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o) (_Balloc)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sbrkr.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o) (_sbrk_r)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-strcmp.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o) (strcmp)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-strlen-stub.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o) (strlen)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfiprintf.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o) (__ssprint_r)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__atexit.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-atexit.o) (__register_exitproc)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-callocr.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o) (_calloc_r)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-freer.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o) (_free_r)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memmove.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfiprintf.o) (memmove)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reallocr.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfiprintf.o) (_realloc_r)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reent.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sbrkr.o) (errno)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libnosys.a(sbrk.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sbrkr.o) (_sbrk)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_addsubdf3.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o) (__aeabi_dsub)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_muldivdf3.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o) (__aeabi_dmul)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_cmpdf2.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o) (__aeabi_dcmpeq)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_unorddf2.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o) (__aeabi_dcmpun)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_fixdfsi.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o) (__aeabi_d2iz)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_aeabi_uldivmod.o)
+                              system_LPC17xx.o (__aeabi_uldivmod)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_udivmoddi4.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_aeabi_uldivmod.o) (__udivmoddi4)
+/opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_dvmd_tls.o)
+                              /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_aeabi_uldivmod.o) (__aeabi_ldiv0)
+
+Allocating common symbols
+Common symbol       size              file
+
+errno               0x4               /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reent.o)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+ .data          0x00000000        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .text          0x00000000       0x74 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+ .ARM.extab     0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+ .ARM.exidx     0x00000000        0x8 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+ .ARM.attributes
+                0x00000000       0x1b /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+ .text          0x00000000        0x0 main.o
+ .data          0x00000000        0x0 main.o
+ .bss           0x00000000        0x0 main.o
+ .text          0x00000000        0x0 startup_LPC17xx.o
+ .data          0x00000000        0x0 startup_LPC17xx.o
+ .bss           0x00000000        0x0 startup_LPC17xx.o
+ .text          0x00000000        0x0 system_LPC17xx.o
+ .data          0x00000000        0x0 system_LPC17xx.o
+ .bss           0x00000000        0x0 system_LPC17xx.o
+ .data.SystemCoreClock
+                0x00000000        0x4 system_LPC17xx.o
+ .text.SystemCoreClockUpdate
+                0x00000000      0x284 system_LPC17xx.o
+ .text._exit    0x00000000        0xc system_LPC17xx.o
+ .text          0x00000000        0x0 uart.o
+ .data          0x00000000        0x0 uart.o
+ .bss           0x00000000        0x0 uart.o
+ .text.uart_getch
+                0x00000000       0x2c uart.o
+ .text.uart_gets
+                0x00000000       0x4c uart.o
+ .text          0x00000000        0x0 i2c.o
+ .data          0x00000000        0x0 i2c.o
+ .bss           0x00000000        0x0 i2c.o
+ .text.i2c_rep_start
+                0x00000000        0xc i2c.o
+ .text          0x00000000        0x0 bmp.o
+ .data          0x00000000        0x0 bmp.o
+ .bss           0x00000000        0x0 bmp.o
+ .text.bmp_write
+                0x00000000       0x3c bmp.o
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-exit.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-exit.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-exit.o)
+ .text.exit     0x00000000       0x20 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-exit.o)
+ .debug_frame   0x00000000       0x28 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-exit.o)
+ .ARM.attributes
+                0x00000000       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-exit.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-impure.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-impure.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-impure.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-init.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-init.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-init.o)
+ .text.__libc_init_array
+                0x00000000       0x50 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-init.o)
+ .debug_frame   0x00000000       0x2c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-init.o)
+ .ARM.attributes
+                0x00000000       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-init.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memset.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memset.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memset.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sprintf.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sprintf.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sprintf.o)
+ .text._sprintf_r
+                0x00000000       0x44 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sprintf.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__call_atexit.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__call_atexit.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__call_atexit.o)
+ .text.__call_exitprocs
+                0x00000000       0xd8 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__call_atexit.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-atexit.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-atexit.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-atexit.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-fini.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-fini.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-fini.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .text._setlocale_r
+                0x00000000       0x40 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .text.__locale_charset
+                0x00000000        0x8 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .text.__locale_mb_cur_max
+                0x00000000        0xc /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .text.__locale_msgcharset
+                0x00000000        0x8 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .text.__locale_cjk_lang
+                0x00000000        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .text.setlocale
+                0x00000000       0x10 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .text.localeconv
+                0x00000000        0x8 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .data.lc_message_charset
+                0x00000000       0x20 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .bss._PathLocale
+                0x00000000        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .bss.__nlocale_changed
+                0x00000000        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .bss.__mlocale_changed
+                0x00000000        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .data.lc_ctype_charset
+                0x00000000       0x20 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .data.__mb_cur_max
+                0x00000000        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memchr-stub.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memchr-stub.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memchr-stub.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memcpy.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memcpy.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mlock.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mlock.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mlock.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ .text.__s2b    0x00000000       0x98 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ .text.__ulp    0x00000000       0x44 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ .text.__b2d    0x00000000       0xd4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ .text.__ratio  0x00000000       0x54 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ .text._mprec_log10
+                0x00000000       0x34 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ .text.__copybits
+                0x00000000       0x48 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ .text.__any_on
+                0x00000000       0x5c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ .rodata.__mprec_tinytens
+                0x00000000       0x28 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sbrkr.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sbrkr.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sbrkr.o)
+ .text          0x00000000      0x1bc /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-strcmp.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-strcmp.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-strcmp.o)
+ .debug_frame   0x00000000       0x34 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-strcmp.o)
+ .ARM.attributes
+                0x00000000       0x1b /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-strcmp.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-strlen-stub.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-strlen-stub.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-strlen-stub.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfiprintf.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfiprintf.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfiprintf.o)
+ .text._svfiprintf_r
+                0x00000000      0xc4c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfiprintf.o)
+ .rodata.blanks.6999
+                0x00000000       0x10 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfiprintf.o)
+ .rodata.str1.4
+                0x00000000       0x2f /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfiprintf.o)
+ .rodata.zeroes.7000
+                0x00000000       0x10 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfiprintf.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__atexit.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__atexit.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__atexit.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-callocr.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-callocr.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-callocr.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-freer.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-freer.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-freer.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memmove.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memmove.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memmove.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reallocr.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reallocr.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reallocr.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reent.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reent.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reent.o)
+ .text.cleanup_glue
+                0x00000000       0x1c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0x88 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reent.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libnosys.a(sbrk.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libnosys.a(sbrk.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libnosys.a(sbrk.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_addsubdf3.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_addsubdf3.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_muldivdf3.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_muldivdf3.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_cmpdf2.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_cmpdf2.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_unorddf2.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_unorddf2.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_fixdfsi.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_fixdfsi.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_aeabi_uldivmod.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_udivmoddi4.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_udivmoddi4.o)
+ .ARM.extab     0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_dvmd_tls.o)
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+ .jcr           0x00000000        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+ .text          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+ .data          0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+ .bss           0x00000000        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x00002000         0x0007e000         xr
+RAM              0x100000c8         0x00007f38         xrw
+USB_RAM          0x2007c000         0x00004000         xrw
+ETH_RAM          0x20080000         0x00004000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m/crt0.o
+LOAD main.o
+LOAD startup_LPC17xx.o
+LOAD system_LPC17xx.o
+LOAD uart.o
+LOAD i2c.o
+LOAD bmp.o
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libstdc++.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libsupc++.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libm.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libg.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libnosys.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libstdc++.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libsupc++.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libm.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libg.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libnosys.a
+START GROUP
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a
+END GROUP
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+START GROUP
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libg.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libm.a
+LOAD /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libnosys.a
+END GROUP
+
+.text           0x00002000     0x5458
+ *(.isr_vector)
+ .isr_vector    0x00002000       0xc4 startup_LPC17xx.o
+                0x00002000                g_pfnVectors
+ *(.text*)
+ .text          0x000020c4       0x5c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .text.main     0x00002120       0x70 main.o
+                0x00002120                main
+ .text.Reset_Handler
+                0x00002190       0x70 startup_LPC17xx.o
+                0x00002190                Reset_Handler
+ .text.Default_Handler
+                0x00002200        0x8 startup_LPC17xx.o
+                0x00002200                TIMER2_IRQHandler
+                0x00002200                DebugMon_Handler
+                0x00002200                RIT_IRQHandler
+                0x00002200                I2C0_IRQHandler
+                0x00002200                SysTick_Handler
+                0x00002200                PWM1_IRQHandler
+                0x00002200                PendSV_Handler
+                0x00002200                I2C1_IRQHandler
+                0x00002200                EINT2_IRQHandler
+                0x00002200                UART1_IRQHandler
+                0x00002200                EINT3_IRQHandler
+                0x00002200                TIMER3_IRQHandler
+                0x00002200                UART0_IRQHandler
+                0x00002200                UsageFault_Handler
+                0x00002200                PLL0_IRQHandler
+                0x00002200                CAN_IRQHandler
+                0x00002200                PLL1_IRQHandler
+                0x00002200                SSP0_IRQHandler
+                0x00002200                I2S_IRQHandler
+                0x00002200                I2C2_IRQHandler
+                0x00002200                RTC_IRQHandler
+                0x00002200                TIMER0_IRQHandler
+                0x00002200                SPI_IRQHandler
+                0x00002200                EINT1_IRQHandler
+                0x00002200                TIMER1_IRQHandler
+                0x00002200                UART2_IRQHandler
+                0x00002200                Default_Handler
+                0x00002200                ADC_IRQHandler
+                0x00002200                SSP1_IRQHandler
+                0x00002200                USB_IRQHandler
+                0x00002200                BOD_IRQHandler
+                0x00002200                MemManage_Handler
+                0x00002200                WDT_IRQHandler
+                0x00002200                SVC_Handler
+                0x00002200                QEI_IRQHandler
+                0x00002200                EINT0_IRQHandler
+                0x00002200                DMA_IRQHandler
+                0x00002200                BusFault_Handler
+                0x00002200                UART3_IRQHandler
+                0x00002200                MCPWM_IRQHandler
+                0x00002200                ENET_IRQHandler
+ .text.SystemInit
+                0x00002208      0x13c system_LPC17xx.o
+                0x00002208                SystemInit
+ .text.sw_delay
+                0x00002344       0x40 system_LPC17xx.o
+                0x00002344                sw_delay
+ .text.uart_init
+                0x00002384       0x6c uart.o
+                0x00002384                uart_init
+ .text.uart_putch
+                0x000023f0       0x30 uart.o
+                0x000023f0                uart_putch
+ .text.uart_puts
+                0x00002420       0x38 uart.o
+                0x00002420                uart_puts
+ .text.i2c_init
+                0x00002458       0x44 i2c.o
+                0x00002458                i2c_init
+ .text.i2c_start
+                0x0000249c       0x2c i2c.o
+                0x0000249c                i2c_start
+ .text.i2c_stop
+                0x000024c8       0x18 i2c.o
+                0x000024c8                i2c_stop
+ .text.i2c_send_addr
+                0x000024e0       0x38 i2c.o
+                0x000024e0                i2c_send_addr
+ .text.i2c_send_data
+                0x00002518       0x38 i2c.o
+                0x00002518                i2c_send_data
+ .text.i2c_recv_ack
+                0x00002550       0x38 i2c.o
+                0x00002550                i2c_recv_ack
+ .text.i2c_recv_nack
+                0x00002588       0x38 i2c.o
+                0x00002588                i2c_recv_nack
+ .text.bmp_init
+                0x000025c0       0x60 bmp.o
+                0x000025c0                bmp_init
+ .text.call_force_again
+                0x00002620       0x44 bmp.o
+                0x00002620                call_force_again
+ .text.bmp_read
+                0x00002664       0xc8 bmp.o
+                0x00002664                bmp_read
+ .text.memset   0x0000272c       0x9c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memset.o)
+                0x0000272c                memset
+ .text.sprintf  0x000027c8       0x4c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sprintf.o)
+                0x000027c8                sprintf
+ .text._svfprintf_r
+                0x00002814     0x175c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o)
+                0x00002814                _svfprintf_r
+ .text.startup.register_fini
+                0x00003f70       0x14 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__call_atexit.o)
+ .text.atexit   0x00003f84        0xc /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-atexit.o)
+                0x00003f84                atexit
+ .text.quorem   0x00003f90      0x12c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o)
+ *fill*         0x000040bc        0x4 
+ .text._dtoa_r  0x000040c0      0xe4c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o)
+                0x000040c0                _dtoa_r
+ .text.__libc_fini_array
+                0x00004f0c       0x28 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-fini.o)
+                0x00004f0c                __libc_fini_array
+ .text._localeconv_r
+                0x00004f34        0x8 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+                0x00004f34                _localeconv_r
+ .text._malloc_r
+                0x00004f3c      0x558 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+                0x00004f3c                _malloc_r
+ .text.memchr   0x00005494       0x8c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memchr-stub.o)
+                0x00005494                memchr
+ .text          0x00005520       0xec /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memcpy.o)
+                0x00005520                memcpy
+ .text.__malloc_lock
+                0x0000560c        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mlock.o)
+                0x0000560c                __malloc_lock
+ .text.__malloc_unlock
+                0x00005610        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mlock.o)
+                0x00005610                __malloc_unlock
+ .text._Balloc  0x00005614       0x50 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x00005614                _Balloc
+ .text._Bfree   0x00005664       0x14 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x00005664                _Bfree
+ .text.__multadd
+                0x00005678       0x80 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x00005678                __multadd
+ .text.__hi0bits
+                0x000056f8       0x40 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x000056f8                __hi0bits
+ .text.__lo0bits
+                0x00005738       0x5c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x00005738                __lo0bits
+ .text.__i2b    0x00005794       0x14 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x00005794                __i2b
+ .text.__multiply
+                0x000057a8      0x13c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x000057a8                __multiply
+ .text.__pow5mult
+                0x000058e4       0xa0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x000058e4                __pow5mult
+ .text.__lshift
+                0x00005984       0xac /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x00005984                __lshift
+ .text.__mcmp   0x00005a30       0x40 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x00005a30                __mcmp
+ .text.__mdiff  0x00005a70      0x128 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x00005a70                __mdiff
+ .text.__d2b    0x00005b98       0xa8 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x00005b98                __d2b
+ .text._sbrk_r  0x00005c40       0x24 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sbrkr.o)
+                0x00005c40                _sbrk_r
+ .text.strlen   0x00005c64       0x5c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-strlen-stub.o)
+                0x00005c64                strlen
+ .text.__ssprint_r
+                0x00005cc0      0x100 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfiprintf.o)
+                0x00005cc0                __ssprint_r
+ .text.__register_exitproc
+                0x00005dc0       0xa4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__atexit.o)
+                0x00005dc0                __register_exitproc
+ .text._calloc_r
+                0x00005e64       0x60 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-callocr.o)
+                0x00005e64                _calloc_r
+ .text._malloc_trim_r
+                0x00005ec4       0x9c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-freer.o)
+                0x00005ec4                _malloc_trim_r
+ .text._free_r  0x00005f60      0x1d0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-freer.o)
+                0x00005f60                _free_r
+ .text.memmove  0x00006130       0xc8 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memmove.o)
+                0x00006130                memmove
+ .text._realloc_r
+                0x000061f8      0x3d4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reallocr.o)
+                0x000061f8                _realloc_r
+ .text._sbrk    0x000065cc       0x1c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libnosys.a(sbrk.o)
+                0x000065cc                _sbrk
+ .text          0x000065e8      0x370 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_addsubdf3.o)
+                0x000065e8                __aeabi_drsub
+                0x000065f0                __aeabi_dsub
+                0x000065f0                __subdf3
+                0x000065f4                __adddf3
+                0x000065f4                __aeabi_dadd
+                0x0000686c                __aeabi_ui2d
+                0x0000686c                __floatunsidf
+                0x0000688c                __floatsidf
+                0x0000688c                __aeabi_i2d
+                0x000068b0                __extendsfdf2
+                0x000068b0                __aeabi_f2d
+                0x000068ec                __aeabi_ul2d
+                0x000068ec                __floatundidf
+                0x000068fc                __floatdidf
+                0x000068fc                __aeabi_l2d
+ .text          0x00006958      0x424 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_muldivdf3.o)
+                0x00006958                __aeabi_dmul
+                0x00006958                __muldf3
+                0x00006bac                __aeabi_ddiv
+                0x00006bac                __divdf3
+ .text          0x00006d7c      0x110 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_cmpdf2.o)
+                0x00006d7c                __gtdf2
+                0x00006d7c                __gedf2
+                0x00006d84                __ltdf2
+                0x00006d84                __ledf2
+                0x00006d8c                __cmpdf2
+                0x00006d8c                __eqdf2
+                0x00006d8c                __nedf2
+                0x00006e08                __aeabi_cdrcmple
+                0x00006e18                __aeabi_cdcmple
+                0x00006e18                __aeabi_cdcmpeq
+                0x00006e28                __aeabi_dcmpeq
+                0x00006e3c                __aeabi_dcmplt
+                0x00006e50                __aeabi_dcmple
+                0x00006e64                __aeabi_dcmpge
+                0x00006e78                __aeabi_dcmpgt
+ .text          0x00006e8c       0x2c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_unorddf2.o)
+                0x00006e8c                __aeabi_dcmpun
+                0x00006e8c                __unorddf2
+ .text          0x00006eb8       0x50 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_fixdfsi.o)
+                0x00006eb8                __fixdfsi
+                0x00006eb8                __aeabi_d2iz
+ .text          0x00006f08       0x30 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_aeabi_uldivmod.o)
+                0x00006f08                __aeabi_uldivmod
+ .text          0x00006f38      0x2ec /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_udivmoddi4.o)
+                0x00006f38                __udivmoddi4
+ .text          0x00007224        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_dvmd_tls.o)
+                0x00007224                __aeabi_ldiv0
+                0x00007224                __aeabi_idiv0
+ *(.init)
+ .init          0x00007228        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+                0x00007228                _init
+ .init          0x0000722c        0x8 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+ *(.fini)
+ .fini          0x00007234        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+                0x00007234                _fini
+ .fini          0x00007238        0x8 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .ctors)
+ *(SORT(.ctors.*))
+ *(.ctors)
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o *crtend?.o) .dtors)
+ *(SORT(.dtors.*))
+ *(.dtors)
+ *(.rodata*)
+ .rodata        0x00007240       0x57 main.o
+ *fill*         0x00007297        0x1 
+ .rodata        0x00007298       0x33 bmp.o
+ *fill*         0x000072cb        0x1 
+ .rodata.str1.4
+                0x000072cc        0x2 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-impure.o)
+ *fill*         0x000072ce        0x2 
+ .rodata._global_impure_ptr
+                0x000072d0        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-impure.o)
+                0x000072d0                _global_impure_ptr
+ .rodata.blanks.7055
+                0x000072d4       0x10 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o)
+ .rodata.str1.4
+                0x000072e4       0x42 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o)
+ *fill*         0x00007326        0x2 
+ .rodata.zeroes.7056
+                0x00007328       0x10 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o)
+ .rodata.str1.4
+                0x00007338       0x10 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o)
+                                 0x12 (size before relaxing)
+ .rodata.str1.4
+                0x00007348        0xc /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+                                 0x12 (size before relaxing)
+ *fill*         0x00007354        0x4 
+ .rodata.__mprec_tens
+                0x00007358       0xc8 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x00007358                __mprec_tens
+ .rodata.__mprec_bigtens
+                0x00007420       0x28 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+                0x00007420                __mprec_bigtens
+ .rodata.p05.5396
+                0x00007448        0xc /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ *(.eh_frame*)
+ .eh_frame      0x00007454        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .eh_frame      0x00007454        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+
+.glue_7         0x00007458        0x0
+ .glue_7        0x00007458        0x0 linker stubs
+
+.glue_7t        0x00007458        0x0
+ .glue_7t       0x00007458        0x0 linker stubs
+
+.vfp11_veneer   0x00007458        0x0
+ .vfp11_veneer  0x00007458        0x0 linker stubs
+
+.v4_bx          0x00007458        0x0
+ .v4_bx         0x00007458        0x0 linker stubs
+
+.iplt           0x00007458        0x0
+ .iplt          0x00007458        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+                0x00007458                __exidx_start = .
+
+.ARM.exidx      0x00007458        0x8
+ *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+ .ARM.exidx     0x00007458        0x8 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_udivmoddi4.o)
+                0x00007460                __exidx_end = .
+                0x00007460                __etext = .
+                0x00007460                __sidata = __etext
+
+.rel.dyn        0x00007460        0x0
+ .rel.iplt      0x00007460        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+
+.data           0x100000c8      0x880 load address 0x00007460
+                0x100000c8                __data_start__ = .
+ *(vtable)
+ *(.data*)
+ .data.impure_data
+                0x100000c8      0x428 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-impure.o)
+ .data._impure_ptr
+                0x100004f0        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-impure.o)
+                0x100004f0                _impure_ptr
+ .data.lconv    0x100004f4       0x38 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .data.__malloc_av_
+                0x1000052c      0x408 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+                0x1000052c                __malloc_av_
+ .data.__malloc_trim_threshold
+                0x10000934        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+                0x10000934                __malloc_trim_threshold
+ .data.__malloc_sbrk_base
+                0x10000938        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+                0x10000938                __malloc_sbrk_base
+                0x1000093c                . = ALIGN (0x4)
+                0x1000093c                PROVIDE (__preinit_array_start, .)
+ *(.preinit_array)
+                0x1000093c                PROVIDE (__preinit_array_end, .)
+                0x1000093c                . = ALIGN (0x4)
+                0x1000093c                PROVIDE (__init_array_start, .)
+ *(SORT(.init_array.*))
+ .init_array.00000
+                0x1000093c        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__call_atexit.o)
+ *(.init_array)
+ .init_array    0x10000940        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+                0x10000944                PROVIDE (__init_array_end, .)
+                0x10000944                . = ALIGN (0x4)
+                0x10000944                PROVIDE (__fini_array_start, .)
+ *(SORT(.fini_array.*))
+ *(.fini_array)
+ .fini_array    0x10000944        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+                0x10000948                PROVIDE (__fini_array_end, .)
+                0x10000948                . = ALIGN (0x4)
+                0x10000948                __data_end__ = .
+
+.jcr            0x10000948        0x0 load address 0x00007ce0
+ .jcr           0x10000948        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+
+.igot.plt       0x10000948        0x0 load address 0x00007ce0
+ .igot.plt      0x10000948        0x0 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+
+.stackarea      0x10000948      0x800 load address 0x00007ce0
+ .stackarea     0x10000948      0x800 startup_LPC17xx.o
+                0x10000948                pulStack
+
+.bss            0x10001148       0x80 load address 0x000084e0
+                0x10001148                __bss_start__ = .
+ *(.bss*)
+ .bss           0x10001148       0x1c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .bss.pressure  0x10001164        0x4 main.o
+                0x10001164                pressure
+ .bss.temperature
+                0x10001168        0x4 main.o
+                0x10001168                temperature
+ .bss.string    0x1000116c       0x20 main.o
+                0x1000116c                string
+ .bss.__malloc_max_total_mem
+                0x1000118c        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+                0x1000118c                __malloc_max_total_mem
+ .bss.__malloc_max_sbrked_mem
+                0x10001190        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+                0x10001190                __malloc_max_sbrked_mem
+ .bss.__malloc_top_pad
+                0x10001194        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+                0x10001194                __malloc_top_pad
+ .bss.__malloc_current_mallinfo
+                0x10001198       0x28 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+                0x10001198                __malloc_current_mallinfo
+ .bss.heap_end.4167
+                0x100011c0        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libnosys.a(sbrk.o)
+ *(COMMON)
+ COMMON         0x100011c4        0x4 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reent.o)
+                0x100011c4                errno
+                0x100011c8                __bss_end__ = .
+
+.heap           0x100011c8        0x0
+                0x100011c8                __end__ = .
+                0x100011c8                end = __end__
+ *(.heap*)
+                0x100011c8                __HeapLimit = .
+
+.stack_dummy    0x100011c8        0x0
+ *(.stack)
+                0x10008000                __StackTop = (ORIGIN (RAM) + LENGTH (RAM))
+                0x10008000                __StackLimit = (__StackTop - SIZEOF (.stack_dummy))
+                0x10008000                PROVIDE (__stack, __StackTop)
+                0x00000001                ASSERT ((__StackLimit >= __HeapLimit), region RAM overflowed with stack)
+OUTPUT(basic.elf elf32-littlearm)
+
+.ARM.attributes
+                0x00000000       0x29
+ .ARM.attributes
+                0x00000000       0x1d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+ .ARM.attributes
+                0x0000001d       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .ARM.attributes
+                0x0000004a       0x33 main.o
+ .ARM.attributes
+                0x0000007d       0x33 startup_LPC17xx.o
+ .ARM.attributes
+                0x000000b0       0x33 system_LPC17xx.o
+ .ARM.attributes
+                0x000000e3       0x33 uart.o
+ .ARM.attributes
+                0x00000116       0x33 i2c.o
+ .ARM.attributes
+                0x00000149       0x33 bmp.o
+ .ARM.attributes
+                0x0000017c       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-impure.o)
+ .ARM.attributes
+                0x000001a9       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memset.o)
+ .ARM.attributes
+                0x000001d6       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sprintf.o)
+ .ARM.attributes
+                0x00000203       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o)
+ .ARM.attributes
+                0x00000230       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__call_atexit.o)
+ .ARM.attributes
+                0x0000025d       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-atexit.o)
+ .ARM.attributes
+                0x0000028a       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o)
+ .ARM.attributes
+                0x000002b7       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-fini.o)
+ .ARM.attributes
+                0x000002e4       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .ARM.attributes
+                0x00000311       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+ .ARM.attributes
+                0x0000033e       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memchr-stub.o)
+ .ARM.attributes
+                0x0000036b       0x1b /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memcpy.o)
+ .ARM.attributes
+                0x00000386       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mlock.o)
+ .ARM.attributes
+                0x000003b3       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ .ARM.attributes
+                0x000003e0       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sbrkr.o)
+ .ARM.attributes
+                0x0000040d       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-strlen-stub.o)
+ .ARM.attributes
+                0x0000043a       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfiprintf.o)
+ .ARM.attributes
+                0x00000467       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__atexit.o)
+ .ARM.attributes
+                0x00000494       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-callocr.o)
+ .ARM.attributes
+                0x000004c1       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-freer.o)
+ .ARM.attributes
+                0x000004ee       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memmove.o)
+ .ARM.attributes
+                0x0000051b       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reallocr.o)
+ .ARM.attributes
+                0x00000548       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reent.o)
+ .ARM.attributes
+                0x00000575       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libnosys.a(sbrk.o)
+ .ARM.attributes
+                0x000005a2       0x1d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_addsubdf3.o)
+ .ARM.attributes
+                0x000005bf       0x1d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_muldivdf3.o)
+ .ARM.attributes
+                0x000005dc       0x1d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_cmpdf2.o)
+ .ARM.attributes
+                0x000005f9       0x1d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_unorddf2.o)
+ .ARM.attributes
+                0x00000616       0x1d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_arm_fixdfsi.o)
+ .ARM.attributes
+                0x00000633       0x1d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x00000650       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x0000067d       0x1d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x0000069a       0x2d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+ .ARM.attributes
+                0x000006c7       0x1d /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+
+.comment        0x00000000       0x6e
+ .comment       0x00000000       0x6e main.o
+                                 0x6f (size before relaxing)
+ .comment       0x0000006e       0x6f startup_LPC17xx.o
+ .comment       0x0000006e       0x6f system_LPC17xx.o
+ .comment       0x0000006e       0x6f uart.o
+ .comment       0x0000006e       0x6f i2c.o
+ .comment       0x0000006e       0x6f bmp.o
+
+.debug_frame    0x00000000      0x8d4
+ .debug_frame   0x00000000       0x34 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memset.o)
+ .debug_frame   0x00000034       0x84 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sprintf.o)
+ .debug_frame   0x000000b8       0x44 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfprintf.o)
+ .debug_frame   0x000000fc       0x50 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__call_atexit.o)
+ .debug_frame   0x0000014c       0x20 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-atexit.o)
+ .debug_frame   0x0000016c       0x84 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-dtoa.o)
+ .debug_frame   0x000001f0       0x34 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-fini.o)
+ .debug_frame   0x00000224       0x9c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-locale.o)
+ .debug_frame   0x000002c0       0x54 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mallocr.o)
+ .debug_frame   0x00000314       0x34 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memchr-stub.o)
+ .debug_frame   0x00000348       0x30 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mlock.o)
+ .debug_frame   0x00000378      0x264 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-mprec.o)
+ .debug_frame   0x000005dc       0x2c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-sbrkr.o)
+ .debug_frame   0x00000608       0x20 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-strlen-stub.o)
+ .debug_frame   0x00000628       0x78 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-svfiprintf.o)
+ .debug_frame   0x000006a0       0x34 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-__atexit.o)
+ .debug_frame   0x000006d4       0x28 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-callocr.o)
+ .debug_frame   0x000006fc       0x74 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-freer.o)
+ .debug_frame   0x00000770       0x30 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-memmove.o)
+ .debug_frame   0x000007a0       0x58 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reallocr.o)
+ .debug_frame   0x000007f8       0x58 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libc.a(lib_a-reent.o)
+ .debug_frame   0x00000850       0x20 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/arm-none-eabi/lib/armv7-m/libnosys.a(sbrk.o)
+ .debug_frame   0x00000870       0x2c /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x0000089c       0x38 /opt/setup/gcc-arm-none-eabi-5_4-2016q2/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/libgcc.a(_udivmoddi4.o)
