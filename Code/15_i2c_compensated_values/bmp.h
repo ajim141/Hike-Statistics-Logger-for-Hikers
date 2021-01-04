@@ -5,6 +5,9 @@
 #include "i2c.h"
 #include <stdio.h>
 #include <string.h>
+#include <math.h>
+
+
 
 #define BMP_W	0xEC
 #define BMP_R	0xED
@@ -100,11 +103,12 @@ temperature measurement output data. Contents depend on pressure resolution.
 void bmp_init(void);
 void set_forced_mode();
 void bmp_write(uint8_t addr, uint8_t byte);
-void bmp_read(uint32_t *pressure, uint32_t *temperature);
+void bmp_read(float *pressure, float *temperature, float *altitude);
 int16_t fetch_calib_values(uint8_t addr);
 void get_all_calib_values(void);
 int32_t bmp280_compensate_temp_int32(int32_t adc_T);
 uint32_t bmp280_compensate_pressure_int64(int32_t adc_P);
+float bmp280_compensate_Altitude_int32(float *pressure);
 void display_calib_values();
 
 /*-------------------- Value Compensation --------------------*/
@@ -122,6 +126,8 @@ void display_calib_values();
 #define dig_p7_lsb_addr 0x9A
 #define dig_p8_lsb_addr 0x9C
 #define dig_p9_lsb_addr 0x9E
+
+#define SEALEVEL        1019
 
 typedef struct bmp280_calib_param
 {

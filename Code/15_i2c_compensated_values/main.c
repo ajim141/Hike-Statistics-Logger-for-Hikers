@@ -3,8 +3,7 @@
 #include "bmp.h"
 #include <stdio.h>
 
-uint32_t pressure;
-uint32_t temperature;
+float pressure, temperature, altitude;
 
 char string[32];
 int main()
@@ -17,8 +16,8 @@ int main()
 	while(1)
 	{	
 		
-		bmp_read(&pressure, &temperature);
-		sprintf(string, "Pressure: %lu and Temperature: %lu", pressure, temperature);
+		bmp_read(&pressure, &temperature, &altitude);
+		sprintf(string, "Pressure: %0.2lf Temperature: %0.2lf  Altitude: %0.2lf", pressure, temperature, altitude);
 		uart_puts(string);
 		uart_puts("\r\n");
 		

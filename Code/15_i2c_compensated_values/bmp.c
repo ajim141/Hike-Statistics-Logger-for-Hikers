@@ -57,7 +57,7 @@ void bmp_write(uint8_t addr, uint8_t byte)
 	i2c_stop();
 }
 
-void bmp_read(uint32_t *pressure, uint32_t *temperature)
+void bmp_read(float *pressure, float *temperature, float *altitude)
 {
 	uint8_t temporary;
 	int32_t raw_temperature = 0;
@@ -96,8 +96,9 @@ void bmp_read(uint32_t *pressure, uint32_t *temperature)
 	temporary = temporary >> 4;
 	raw_temperature |= temporary;
 
-	*temperature = bmp280_compensate_temp_int32(raw_temperature);
-	*pressure = bmp280_compensate_pressure_int64(raw_pressure) >> 8;
+	*temperature = (float)bmp280_compensate_temp_int32(raw_temperature) / 100;
+	*pressure = (float)(bmp280_compensate_pressure_int64(raw_pressure) >> 8) / 100;
+	*altitude = (float)bmp280_compensate_Altitude_int32(pressure) ;
 
 	i2c_stop();
 }
@@ -233,4 +234,9 @@ uint32_t bmp280_compensate_pressure_int64(int32_t adc_P)
 	var2 = (((int64_t)calib_values.dig_p8) * p) >> 19;
 	p = ((p + var1 + var2) >> 8) + (((int64_t)calib_values.dig_p7) << 4);
 	return (uint32_t)p;
+}
+
+float bmp280_compensate_Altitude_int32(float *pressure) {
+
+  return (44330.0 * (1 - pow(*pressure / SEALEVEL, 0.1903)));
 }
