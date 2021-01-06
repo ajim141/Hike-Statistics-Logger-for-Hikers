@@ -1,0 +1,42 @@
+MariaDB [(none)]> create database gps_db
+    -> ;
+Query OK, 1 row affected (0.00 sec)
+
+MariaDB [(none)]> show databases;
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| desd_db            |
+| gps_db             |
+| movie_db           |
+| mysql              |
+| performance_schema |
+| test               |
++--------------------+
+7 rows in set (0.00 sec)
+
+MariaDB [(none)]> use gps_db;
+MariaDB [gps_db]> create table gps_table(id integer primary key auto_increment, time INT, latitude DOUBLE, nsh CHAR, longitude DOUBLE, ewh CHAR, fixQuality INT, connectedSats INT, status CHAR, speed DOUBLE, date INT, pressure FLOAT( 6, 2 ), temperature FLOAT( 4, 2 ), altitude FLOAT( 6, 2 ));
+
+MariaDB [gps_db]> show tables;
++------------------+
+| Tables_in_gps_db |
++------------------+
+| gps_table        |
++------------------+
+1 row in set (0.01 sec)
+
+MariaDB [gps_db]> select * from gps_table;
+Empty set (0.00 sec)
+
+MariaDB [gps_db]> insert into gps_table (time, latitude, nsh, longitude, ewh, fixQuality, connectedSats, status, speed, date, pressure, temperature, altitude) values ('091036', '1913.52815', 'N', '07249.93258', 'E', '1', '4', 'A', '2.0000', '060121', '1019.64', '25.36', '18.48');
+Query OK, 1 row affected (0.01 sec)
+
+MariaDB [gps_db]> select * from gps_table;
++----+-------+------------+------+------------+------+------------+---------------+--------+-------+-------+----------+-------------+----------+
+| id | time  | latitude   | nsh  | longitude  | ewh  | fixQuality | connectedSats | status | speed | date  | pressure | temperature | altitude |
++----+-------+------------+------+------------+------+------------+---------------+--------+-------+-------+----------+-------------+----------+
+|  1 | 91036 | 1913.52815 | N    | 7249.93258 | E    |          1 |             4 | A      |     2 | 60121 |  1019.64 |       25.36 |    18.48 |
++----+-------+------------+------+------------+------+------------+---------------+--------+-------+-------+----------+-------------+----------+
+1 row in set (0.01 sec)
