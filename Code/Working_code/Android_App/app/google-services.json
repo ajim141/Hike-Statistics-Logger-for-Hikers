@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "717610509539",
+    "project_id": "hike-stats-45c27",
+    "storage_bucket": "hike-stats-45c27.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717610509539:android:cc634f8d79ce5a105b11d6",
+        "android_client_info": {
+          "package_name": "com.ajimtamboli141.hike_stats"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "717610509539-v3kjneqvues34h2mekttes0ivn2fhq78.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDe5bpJFS3PNjWygZzkN6_oxe9v0FLJfNk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "717610509539-v3kjneqvues34h2mekttes0ivn2fhq78.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
