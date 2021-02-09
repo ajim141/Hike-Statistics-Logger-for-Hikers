@@ -1,0 +1,43 @@
+
+step 1 - Creating table
+
+	> create database gps_db
+
+step 2 - change database to gps_db
+	
+	> use gps_db;
+
+step 3 - creating the table
+	> create table gps_table(id integer primary key auto_increment, time INT, latitude DOUBLE, nsh CHAR, longitude DOUBLE, ewh CHAR, fixQuality INT, connectedSats INT, status CHAR, speed DOUBLE, date INT, pressure FLOAT( 6, 2 ), temperature FLOAT( 4, 2 ), altitude FLOAT( 6, 2 ));
+
+step 4 - check if the table is created
+	
+	> show tables; 
+	
+step 5 - insert one entry into the table 
+	
+	> insert into gps_table (time, latitude, nsh, longitude, ewh, fixQuality, connectedSats, status, speed, date, pressure, temperature, altitude) values ('091036', '1913.52815', 'N', '07249.93258', 'E', '1', '4', 'A', '2.0000', '060121', '1019.64', '25.36', '18.48');
+
+
+step 6 - showing the table
+	
+	> select * from gps_table;
+
+step 7 - test using json object
+	{
+    "time": "121738",
+    "latitude": "1833.229554",
+    "nsh": "N",
+    "longitude": "7348.419112",
+    "ewh": "E",
+    "fixQuality": "1",
+    "connectedSats": "4",
+    "status": "A",
+    "speed": "4.0000",
+    "date": "070121",
+    "pressure": "1018.36",
+    "temperature": "22.05",
+    "altitude": "683.90"
+	}
+
+
